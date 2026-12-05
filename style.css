@@ -134,13 +134,14 @@ body {
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1rem;
   list-style: none;
 }
 
@@ -213,6 +214,33 @@ body {
 .theme-toggle:hover {
   border-color: var(--border-medium);
   color: var(--text-primary);
+}
+
+.print-btn {
+  background: var(--accent-muted);
+  border: 1px solid var(--border-accent);
+  color: var(--accent-primary);
+  height: 36px;
+  padding: 0 0.75rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.print-btn[hidden] {
+  display: none;
+}
+
+.print-btn:hover {
+  background: var(--accent-primary);
+  color: var(--bg-body);
 }
 
 [data-theme="dark"] .moon-icon { display: none; }
@@ -839,5 +867,87 @@ body {
   }
   .nav-links {
     display: none;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm 16mm;
+  }
+
+  :root,
+  [data-theme="dark"],
+  [data-theme="light"] {
+    --bg-body: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-surface-elevated: #ffffff;
+    --bg-surface-subtle: #ffffff;
+    --bg-tag: #f1f5f9;
+    --border-subtle: #cbd5e1;
+    --border-medium: #94a3b8;
+    --text-primary: #0f172a;
+    --text-secondary: #334155;
+    --text-tertiary: #475569;
+    --text-highlight: #0f172a;
+    --accent-primary: #0369a1;
+    --accent-muted: #e0f2fe;
+    --badge-live-bg: #ecfdf5;
+    --badge-live-text: #047857;
+    --badge-live-border: #a7f3d0;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 0;
+    display: block;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .portfolio-container {
+    max-width: 100%;
+    gap: 1.75rem;
+  }
+
+  .site-nav {
+    display: none !important;
+  }
+
+  .skills-grid,
+  .compact-projects-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .experience-card,
+  .highlight-project,
+  .compact-card,
+  .skill-col,
+  .bio-card,
+  .edu-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 1rem 1.15rem;
+  }
+
+  .section-header,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  a.outbound-link .arrow-icon {
+    display: none;
+  }
+
+  a.outbound-link[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.72rem;
+    color: #475569;
+    word-break: break-all;
   }
 }

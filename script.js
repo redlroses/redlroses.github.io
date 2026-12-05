@@ -81,4 +81,11 @@
   // Initialize Language
   const initialLang = getPreferredLanguage();
   applyLanguage(initialLang);
+
+  // --- Print / Save as PDF ---
+  const printBtn = document.getElementById('print-btn');
+  if (printBtn) {
+    printBtn.hidden = false;
+    printBtn.addEventListener('click', () => window.print());
+  }
 })();

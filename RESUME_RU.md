@@ -86,7 +86,7 @@
 
 ## 🎮 Game Jams:
 
-* **Official Unity Game Jam 2026:** [Dicefull (itch.io)](https://redlroses.itch.io/dicefull) · [GitHub](https://github.com/redlroses/Dicefull) · [Страница джема](https://itch.io/jam/official-unity-game-jam-2026)
+* **Official Unity Game Jam 2026:** [Dicefull (itch.io)](https://redlroses.itch.io/dicefull) · [GitHub](https://github.com/redlroses/Dicefull)
 * **GMTK Game Jam 2026:** [Firefighters (itch.io)](https://wowash.itch.io/firefighters)
 * **GMTK Game Jam 2025:** [Water Cycle (itch.io)](https://wowash.itch.io/water-cycle)
 

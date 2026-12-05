@@ -27,7 +27,7 @@
 
 Ключевые достижения:
 • Руководил командой из 2–3 разработчиков на симуляторе Drone Academy (релиз в Steam): отвечал за архитектуру, Code Review и с нуля разработал внутриигровой редактор уровней с сериализацией в Newtonsoft.Json.
-• Спроектировал детерминированный цикл пошаговой симуляции боя для сетевой тактической игры «Берлога: Защита пасеки» (релиз на VK Play), исключив рассинхрон между клиентами; реализовал геймплей, работу с камерой (Cinemachine), анимации UI (DOTween), телеметрию по REST API и перевел проект на Unity 6.
+• Спроектировал детерминированный пошаговый цикл симуляции боя для мультиплеерной тактической PvP-игры «Арена: Защита пасеки» (онлайн и отложенные бои отрядов, платформа «Талант» Кружкового движения), исключив рассинхрон; реализовал геймплей, камеру (Cinemachine), анимации UI (DOTween), телеметрию по REST API и перевел проект на Unity 6.
 • Оптимизировал сетевой обмен на Mirror Networking в коммерческом мультиплеерном VR-сборнике Warpoint Kidz, устранив избыточную синхронизацию и снизив сетевые задержки; разработал клиентское приложение оператора на Unity и прототип новой VR-игры с нуля.
 • Разработал кастомный сетевой протокол (TCP/IP, WebSockets, Protobuf) с видеостримингом в реальном времени, передачей голоса и авто-реконнектом по Wi-Fi, а также приложение оператора на .NET MAUI с синхронизированной съемкой для VR-аттракциона Stuntman (HDRP).
 • Реализовал AR-режим (Passthrough) с привязкой 3D-моделей к реальным объектам, кастомный пост-процесс шейдер Edge Detection (HLSL / ShaderLab), 3D-замеры и асинхронную загрузку аватаров (Addressables, UniTask, REST API) в корпоративной платформе BIM-VR.
@@ -35,7 +35,7 @@
 
 Релизы и кейсы:
 • Drone Academy (Steam): https://store.steampowered.com/app/3453500/Drone_Academy/
-• Берлога: Защита пасеки (VK Play): https://vkplay.ru/play/game/berloga-zaschita-paseki-33675/?mt_link_id=jfwxy9
+• Арена: Защита пасеки (платформа «Талант»): https://talent.kruzhok.org/
 • BIM-VR: https://jetxr.style/bim-vr
 
 Стек: C#, .NET, Unity 6 / 2022, ООП / OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR, UPM, Git, GitLab CI/CD.

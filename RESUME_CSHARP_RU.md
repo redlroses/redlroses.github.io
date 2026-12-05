@@ -23,7 +23,7 @@
 * **Должность:** `C# / .NET Software Engineer`
 
 ```text
-Разработка коммерческого ПО, клиент-серверных систем, симуляторов, кроссплатформенных приложений и инструментов автоматизации на C# и .NET под Windows, Linux, Android, iOS и XR/VR-платформы (с использованием Unity-рантайма). Работа в командах по Agile / Scrum (Code Review, проектирование архитектуры).
+Разработка коммерческого ПО, клиент-серверных систем, симуляторов, кроссплатформенных приложений и инструментов автоматизации на C# и .NET под Windows, Linux, Android, iOS и XR/VR-платформы (с использованием Unity-рантайма). Работа в командах по Agile / Scrum (Code Review, проектирование архитектуры), применяю AI-агенты в разработке (Cursor, Copilot, LLM, MCP).
 
 Ключевые достижения:
 • Спроектировал и реализовал кастомный клиент-серверный протокол (TCP / Sockets) для распределенной системы коммерческого аттракциона: обеспечил потоковую передачу видео и голоса в реальном времени, а также стабильную работу с автоматическим восстановлением соединения при плохом качестве сети.
@@ -38,7 +38,7 @@
 • Арена: Защита пасеки (платформа «Талант»): https://talent.kruzhok.org/
 • BIM-VR: https://jetxr.style/bim-vr
 
-Стек: C#, .NET, ООП / OOP, SOLID, Design Patterns, async/await, Многопоточность (Jobs System, Burst Compiler), DI (Zenject, VContainer, Reflex), UniTask, UniRx, Клиент-серверная архитектура, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, Mirror Networking, HSM / FSM, GraphML, .NET MAUI (базовый уровень), Unity, Git, GitLab CI/CD, Windows, Linux, Android, iOS, JetBrains Rider, Visual Studio.
+Стек: C#, .NET, ООП / OOP, SOLID, Design Patterns, async/await, Многопоточность (Jobs System, Burst Compiler), DI (Zenject, VContainer, Reflex), UniTask, UniRx, Клиент-серверная архитектура, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, Mirror Networking, HSM / FSM, GraphML, .NET MAUI (базовый уровень), Unity, Git, GitLab CI/CD, Windows, Linux, Android, iOS, Cursor, AI-агенты (LLM, Copilot, MCP), JetBrains Rider, Visual Studio.
 ```
 
 ---
@@ -94,8 +94,8 @@
 25. `CI/CD`
 26. `GitLab CI`
 27. `iOS`
-28. `JetBrains Rider`
-29. `Agile`
+28. `Cursor`
+29. `AI-агенты`
 
 **Базовый уровень:**
 30. `.NET MAUI`

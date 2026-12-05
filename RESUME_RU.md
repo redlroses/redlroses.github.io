@@ -23,7 +23,7 @@
 * **Должность:** `Unity Developer / Software Engineer`
 
 ```text
-Разработка коммерческих игр, симуляторов, XR/VR-приложений и внутренних инструментов на Unity (Unity 6 / 2022) и C#/.NET под PC (Windows, Linux), Android, iOS и VR-шлемы (Meta Quest, PICO, HTC Vive). Работа в командах по Agile / Scrum (Code Review, проектирование архитектуры).
+Разработка коммерческих игр, симуляторов, XR/VR-приложений и внутренних инструментов на Unity (Unity 6 / 2022) и C#/.NET под PC (Windows, Linux), Android, iOS и VR-шлемы (Meta Quest, PICO, HTC Vive). Работа в командах по Agile / Scrum (Code Review, проектирование архитектуры), использую AI-агенты в разработке (Cursor, Copilot, LLM, MCP).
 
 Ключевые достижения:
 • Руководил командой из 2–3 разработчиков на симуляторе квадрокоптера Drone Academy (релиз в Steam): приняли проект на доработку от сторонней студии, разобрались в чужой кодовой базе, провели рефакторинг и оптимизацию производительности; адаптировали работу различных реальных пультов управления дронами с Unity, отвечал за архитектуру и с нуля разработал внутриигровой редактор уровней для создания и настройки учебных трасс.
@@ -38,7 +38,7 @@
 • Арена: Защита пасеки (платформа «Талант»): https://talent.kruzhok.org/
 • BIM-VR: https://jetxr.style/bim-vr
 
-Стек: C#, .NET, Unity 6 / 2022, ООП / OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR, UPM, Git, GitLab CI/CD.
+Стек: C#, .NET, Unity 6 / 2022, ООП / OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR, UPM, Git, GitLab CI/CD, Cursor, AI-агенты (LLM, Copilot, MCP).
 ```
 
 ---
@@ -79,24 +79,24 @@
 12. `URP`
 13. `Unity Profiler`
 14. `Оптимизация производительности`
-15. `Newtonsoft.Json`
-16. `OpenXR`
-17. `Android`
-18. `Git`
+15. `OpenXR`
+16. `Android`
+17. `Git`
+18. `Cursor`
 
 **Средний уровень:**
 19. `VContainer`
 20. `UniRx`
 21. `Addressables`
-22. `Cinemachine`
-23. `HLSL`
-24. `Mirror Networking`
-25. `TCP/IP`
-26. `WebSockets`
-27. `REST API`
-28. `Protobuf`
-29. `iOS`
-30. `CI/CD`
+22. `HLSL`
+23. `Mirror Networking`
+24. `TCP/IP`
+25. `WebSockets`
+26. `REST API`
+27. `Newtonsoft.Json`
+28. `iOS`
+29. `CI/CD`
+30. `AI-агенты`
 
 ---
 

@@ -26,7 +26,7 @@
 **Апрель 2024 — настоящее время**  
 **Должность:** Unity Developer & Software Engineer
 
-Разрабатываю коммерческие игры, симуляторы, XR/VR-приложения, мобильные приложения и внутренние инструменты автоматизации на Unity и C#/.NET под Windows, Linux, Android, iOS и автономные/PC VR-шлемы (Meta Quest, HTC Vive). Проектирую клиентскую и сетевую архитектуру (OOP, SOLID, Design Patterns), пишу шейдеры, профилирую и оптимизирую производительность под целевые платформы (в том числе с Burst Compiler и Jobs System), работаю по Agile / Scrum (Code Review, техгайды) и применяю современные AI-инструменты (Cursor, LLM-агенты) для ускорения разработки и ревью.
+Разрабатываю коммерческие игры, симуляторы, XR/VR-приложения, мобильные приложения и внутренние инструменты автоматизации на Unity и C#/.NET под Windows, Linux, Android, iOS и автономные/PC VR-шлемы (Meta Quest, PICO, HTC Vive). Проектирую клиентскую и сетевую архитектуру (OOP, SOLID, Design Patterns), пишу шейдеры, профилирую и оптимизирую производительность под целевые платформы (в том числе с Burst Compiler и Jobs System), работаю по Agile / Scrum (Code Review, техгайды) и применяю современные AI-инструменты (Cursor, LLM-агенты) для ускорения разработки и ревью.
 
 **Ключевые проекты и достижения:**
 
@@ -61,7 +61,7 @@
   * **Unity Build Automation Tool:** разработал внутренний UPM-пакет для пакетной сборки проектов под Android, Windows и Linux в один клик с автоматической архивацией и версионированием (интеграция в GitLab CI/CD);
   * **CyberiadaLogic:** участвовал в разработке визуального редактора узлов (Unity Editor API, UI Toolkit), конвертера GraphML и движка иерархических машин состояний (HSM / FSM).
 
-**Стек:** C#, .NET, Unity 6 / 2022, OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, HSM / FSM, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR (Meta Quest, HTC Vive), Final IK, .NET MAUI (приложение оператора), Unity Editor API, UI Toolkit, UPM Packages, Android SDK, Windows, Linux, Git, GitLab CI/CD, Agile / Scrum, JetBrains Rider, Visual Studio.
+**Стек:** C#, .NET, Unity 6 / 2022, OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, HSM / FSM, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR (Meta Quest, PICO, HTC Vive), Final IK, .NET MAUI (приложение оператора), Unity Editor API, UI Toolkit, UPM Packages, Android SDK, Windows, Linux, Git, GitLab CI/CD, Agile / Scrum, JetBrains Rider, Visual Studio.
 
 ---
 

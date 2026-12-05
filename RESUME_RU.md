@@ -1,7 +1,7 @@
-# Евгений Батенков — Резюме для hh.ru (ATS & AI-оптимизированное)
+# Евгений Батенков — Резюме для hh.ru
 
-> Готовые тексты для переноса **1-в-1** в поля **hh.ru**.  
-> Оптимизировано по объему под ИИ-фильтры, ATS-парсеры и живых рекрутеров: **~3 700 символов / ~450 слов** в текстовых блоках (**~550 слов** вместе с шапкой и 30 тегами — точно в эталоне 2 500–5 500 символов и 400–700 слов на 2 страницы).  
+> Написано по стандартам **Harvard Resume Guide**, **The Tech Resume Inside Out (Gergely Orosz)**, **Google XYZ** и рекомендациям **hh.ru / Хабр Карьеры** под живого HR, техлида и ИИ-фильтры (ATS).  
+> Все текстовые блоки готовы к копированию **1-в-1** в поля hh.ru (без Markdown-разметки).  
 > **Актуальность:** Декабрь 2026.
 
 ---
@@ -11,7 +11,7 @@
 * **Имя и фамилия:** `Евгений Батенков`
 * **Желаемая должность:** `Unity-разработчик / Unity Developer (C#)`
 * **Специализация (КРИТИЧНО):** `Программист, разработчик` *(обязательно убрать «Гейм-дизайнер»!)*
-* **Тип занятости / формат:** Полная занятость · Удалённо / На месте работодателя / Гибрид *(готов к переезду)*
+* **Тип занятости / формат:** Полная занятость · Удалённо / Офис / Гибрид *(готов к переезду)*
 * **Контакты:** `+7 (950) 195-51-85`, Telegram `@redlroses`, Email `redlroses.rlr@gmail.com`
 
 ---
@@ -23,17 +23,22 @@
 * **Должность:** `Unity Developer / Software Engineer`
 
 ```text
-Разработка коммерческих игр, симуляторов, XR/VR-приложений и инструментов автоматизации на Unity (Unity 6 / 2022 / Unity 3D) и C#/.NET под PC (Windows, Linux), Android, iOS и VR-шлемы (Meta Quest, PICO, HTC Vive). Работаю по Agile / Scrum (Code Review), использую AI-инструменты (Cursor, Copilot, LLM-агенты).
+Разработка коммерческих игр, симуляторов, XR/VR-приложений и внутренних инструментов на Unity (Unity 6 / 2022) и C#/.NET под PC (Windows, Linux), Android, iOS и VR-шлемы (Meta Quest, PICO, HTC Vive). Работа в продуктовых и проектных командах по Agile / Scrum (Code Review, декомпозиция задач).
 
-Ключевые проекты и достижения:
-• Drone Academy (Steam — https://store.steampowered.com/app/3453500/Drone_Academy/): тимлид команды (2–3 чел.), архитектура и разработка с нуля внутриигрового редактора уровней (Newtonsoft.Json).
-• Arena / «Берлога: Защита пасеки» (VK Play — https://vkplay.ru/play/game/berloga-zaschita-paseki-33675/?mt_link_id=jfwxy9): полный цикл до релиза, детерминированная пошаговая симуляция боя без рассинхрона, геймплей, Cinemachine, DOTween, REST API телеметрия, перевод на Unity 6.
-• Warpoint Kidz: интерфейс и логика планшета оператора (Unity), геймплей и прототип новой VR-игры с нуля, оптимизация сети на Mirror Networking (снижение лишней синхронизации и задержек).
-• Stuntman: кастомный сетевой протокол (TCP/IP, WebSockets, Protobuf) — видеостриминг на планшет в реальном времени, голос, авто-реконнект по Wi-Fi; приложение оператора (.NET MAUI) с синхронизированной съемкой и автосклейкой; геймплейные фичи на HDRP.
-• BIM-VR (https://jetxr.style/bim-vr): AR-режим (Passthrough) с привязкой к реальным объектам, 3D-замеры, кастомный Edge Detection шейдер (HLSL), асинхронная загрузка аватаров (REST API, Addressables, UniTask).
-• Внутренний тулинг: Unity Build Automation Tool (UPM-пакет пакетной сборки Android/Windows/Linux в 1 клик, архивация, GitLab CI/CD) и CyberiadaLogic (редактор узлов на Unity Editor API / UI Toolkit, GraphML, HSM/FSM).
+Ключевые достижения:
+• Руководил командой из 2–3 разработчиков на симуляторе Drone Academy (релиз в Steam): отвечал за архитектуру, Code Review и с нуля разработал внутриигровой редактор уровней с сериализацией в Newtonsoft.Json.
+• Спроектировал детерминированный цикл пошаговой симуляции боя для сетевой тактической игры «Берлога: Защита пасеки» (релиз на VK Play), исключив рассинхрон между клиентами; реализовал геймплей, работу с камерой (Cinemachine), анимации UI (DOTween), телеметрию по REST API и перевел проект на Unity 6.
+• Оптимизировал сетевой обмен на Mirror Networking в коммерческом мультиплеерном VR-сборнике Warpoint Kidz, устранив избыточную синхронизацию и снизив сетевые задержки; разработал клиентское приложение оператора на Unity и прототип новой VR-игры с нуля.
+• Разработал кастомный сетевой протокол (TCP/IP, WebSockets, Protobuf) с видеостримингом в реальном времени, передачей голоса и авто-реконнектом по Wi-Fi, а также приложение оператора на .NET MAUI с синхронизированной съемкой для VR-аттракциона Stuntman (HDRP).
+• Реализовал AR-режим (Passthrough) с привязкой 3D-моделей к реальным объектам, кастомный пост-процесс шейдер Edge Detection (HLSL / ShaderLab), 3D-замеры и асинхронную загрузку аватаров (Addressables, UniTask, REST API) в корпоративной платформе BIM-VR.
+• Автоматизировал пакетные сборки под Android, Windows и Linux, разработав внутренний UPM-пакет сборки в один клик с архивацией и интеграцией в GitLab CI/CD; участвовал в разработке визуального редактора графов состояний (Unity Editor API, UI Toolkit, HSM/FSM).
 
-Стек: C#, .NET, Unity 6/2022, ООП/OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, HSM/FSM, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL/ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR, UPM, Git, GitLab CI/CD.
+Релизы и кейсы:
+• Drone Academy (Steam): https://store.steampowered.com/app/3453500/Drone_Academy/
+• Берлога: Защита пасеки (VK Play): https://vkplay.ru/play/game/berloga-zaschita-paseki-33675/?mt_link_id=jfwxy9
+• BIM-VR: https://jetxr.style/bim-vr
+
+Стек: C#, .NET, Unity 6 / 2022, ООП / OOP, SOLID, Design Patterns, DI (Zenject, VContainer, Reflex), UniTask, UniRx, async/await, Addressables, DOTween, Cinemachine, URP, HDRP, HLSL / ShaderLab, Shader Graph, Burst Compiler, Jobs System, Unity Profiler, Mirror Networking, TCP/IP, WebSockets, REST API, Newtonsoft.Json, Protobuf, OpenXR, UPM, Git, GitLab CI/CD.
 ```
 
 ---
@@ -43,18 +48,21 @@
 * **Должность:** `Unity Developer`
 
 ```text
-Разработка коммерческих мобильных игр на C# и Unity под Android и iOS.
+Разработка коммерческой мобильной аркады Flash Ball под Android и iOS в команде из 6 человек (проект доведен до релиза в Google Play).
 
-• Flash Ball (мобильная аркада, релиз в Google Play, команда 6 чел.): проектирование архитектуры на ECS (Entitas), реализация кор-механик, физики и анимаций (DOTween); настройка Addressables и мобильных SDK; профилирование (Unity Profiler, Memory Profiler, Frame Debugger) и оптимизация отрисовки/памяти для стабильных 60 FPS на бюджетных устройствах.
+Ключевые достижения:
+• Спроектировал игровую архитектуру и кор-механики на базе ECS (Entitas), реализовал физику отскоков, логику компонентов и анимации интерфейса на DOTween.
+• Провел профилирование (Unity Profiler, Memory Profiler, Frame Debugger) и оптимизировал отрисовку и работу с памятью (batching, draw calls, снижение аллокаций), обеспечив стабильные 60 FPS на бюджетных смартфонах.
+• Настроил асинхронную загрузку ассетов через Addressables, интегрировал мобильные SDK и подготовил релизные сборки.
 
-Стек: C#, Unity, ECS (Entitas), ООП, SOLID, DOTween, Addressables, Unity Profiler, Android, iOS, Git.
+Стек: C#, Unity, ECS (Entitas), ООП, SOLID, DOTween, Addressables, Unity Profiler, Memory Profiler, Android, iOS, Git.
 ```
 
 ---
 
 ## 🏷 3. Ключевые навыки для hh.ru (ровно 30 тегов)
 
-> Добавьте весь список (лимит hh.ru — 30 тегов) и проставьте уровни владения (+17% к весу анкеты). Старые `MPV`, `PS`, `SourceTree`, `Blender`, `WebGL` удалить.
+> Добавьте весь список (максимум hh.ru — 30 тегов) и проставьте уровни владения (+17% к весу анкеты). Старые `MPV`, `PS`, `SourceTree`, `Blender`, `WebGL` удалить.
 
 **Продвинутый уровень:**
 1. `Unity`
@@ -103,14 +111,16 @@
 ## 👤 5. Блок «Обо мне» (копировать 1-в-1 в поле «Обо мне» на hh.ru)
 
 ```text
-Unity / C# инженер с 4+ годами коммерческого опыта (игры, симуляторы, XR/VR, мобильные приложения и внутренние инструменты). Базовое образование в автоматизации производств дало сильную математическую и аппаратную базу (теория управления, датчики, микроконтроллеры) — в разработке делаю упор на стабильность систем, надежность сети и строгий профилинг.
+Unity / C# разработчик с 4+ годами коммерческого опыта в создании игр, симуляторов, XR-приложений и внутренних инструментов для команд. Базовое инженерное образование в автоматизации производств дало сильную математическую и аппаратную базу — в разработке делаю упор на стабильность архитектуры, надежность сетевых протоколов и профилирование под целевую платформу. В ежедневной работе использую AI-инструменты (Cursor, Copilot, LLM-агенты) для прототипирования, рефакторинга и ускорения рутинных задач.
 
-Портфолио: https://redlroses.github.io/ · GitHub: https://github.com/redlroses
+Портфолио и код:
+• Сайт-портфолио: https://redlroses.github.io/
+• GitHub: https://github.com/redlroses
 
 Личные проекты и Game Jams:
-• Unity Build Tool (готовится к релизу на Asset Store): автоматизация сборок для Unity 6 / Build Profiles (Addressables, zip, Git-версионирование, Telegram/Discord, CI/CD CLI) — https://github.com/redlroses/unity-build-tool
-• Ray Marching Lava Lamp (URP / RenderGraph / HLSL / SDF): объемный процедурный рендерер с Ray-AABB ускорением — https://github.com/redlroses/ray-marching
-• Game Jams: Dicefull (https://redlroses.itch.io/dicefull), Firefighters (https://wowash.itch.io/firefighters), Water Cycle (https://wowash.itch.io/water-cycle)
+• Unity Build Tool (готовится к релизу на Unity Asset Store) — инструмент автоматизации мультиплатформенных сборок для Unity 6 / Build Profiles (Addressables, zip, Git-версионирование, уведомления, CI/CD CLI): https://github.com/redlroses/unity-build-tool
+• Ray Marching Lava Lamp — процедурный объемный рендерер на Unity URP / RenderGraph / HLSL (SDF, Ray-AABB ускорение): https://github.com/redlroses/ray-marching
+• Участие в гейм-джемах: Official Unity Game Jam 2026 (Dicefull — https://redlroses.itch.io/dicefull), GMTK 2026 (Firefighters — https://wowash.itch.io/firefighters), GMTK 2025 (Water Cycle — https://wowash.itch.io/water-cycle).
 
 Интересы: микроконтроллеры (Arduino, ESP, STM), 3D-печать и моделирование, горный велосипед (MTB), походы, фотография.
 ```
@@ -120,7 +130,8 @@ Unity / C# инженер с 4+ годами коммерческого опыт
 ## ✅ 6. Чек-лист перед публикацией на hh.ru
 
 1. **Удалить блок «Повышение квалификации, курсы»** (курс 2023 года).
-2. **Сменить специализацию** на **«Программист, разработчик»** и должность на **`Unity-разработчик / Unity Developer (C#)`**.
-3. **Вставить блоки из разделов 2 и 5** (удалить старые пет-проекты 2023 года, `draft=true`, `myresume.ru`, битую ссылку Google Play и опечатки `телеграмм` / `контанты`).
-4. **Заменить старые теги** на 30 тегов из раздела 3 и проставить уровни.
-5. **Обновлять дату резюме** каждые 3–5 дней кнопкой «Поднять в поиске».
+2. **Сменить специализацию** с «Гейм-дизайнер» на **«Программист, разработчик»**.
+3. **Обновить желаемую должность:** `Unity-разработчик / Unity Developer (C#)`.
+4. **Вставить блоки из разделов 2 и 5** (удалить старые пет-проекты 2023 года, `draft=true`, `myresume.ru`, битую ссылку Google Play и опечатки `телеграмм` / `контанты`).
+5. **Заменить старые теги** на 30 тегов из раздела 3 и выставить уровни владения.
+6. **Обновлять дату резюме** каждые 3–5 дней кнопкой «Поднять в поиске».

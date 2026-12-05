@@ -140,7 +140,8 @@
 * Сайт-портфолио: https://redlroses.github.io/
 * GitHub: https://github.com/redlroses
 
-**Личный R&D проект:**
+**Личные проекты:**
+* **Unity Build Tool (Unity 6 / UPM, готовится к релизу на Unity Asset Store):** инструмент автоматизации мультиплатформенных сборок (Build Profiles) с поддержкой Addressables, zip-архивации, версионирования через Git, расширяемых pre/post-процессоров, уведомлений (Telegram, Discord, Slack) и CI/CD CLI — https://github.com/redlroses/unity-build-tool
 * **Ray Marching Lava Lamp (Unity URP / HLSL):** процедурный объемный рендерер на Unity URP и RenderGraph с генерацией органических форм методом Ray Marching по полям расстояний (SDF) без полигональных 3D-мешей, Ray-AABB ускорением и кастомной HLSL-моделью освещения — https://github.com/redlroses/ray-marching
 
 **Участие в Game Jams:**
